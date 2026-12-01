@@ -18,21 +18,36 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title:  takb123's blog
-email: takutoban22@gmail.com
+title:  takb's blog
 description: >- # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
   line in _config.yml. It will appear in your document head meta (for
   Google search results) and in your feed.xml site description.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: takb123
-github_username:  takb123
 
 # Build settings
-theme: minima
+# theme: minima
+remote_theme: "jekyll/minima@4de3223"
 plugins:
   - jekyll-feed
+  - jekyll-remote-theme
+  - jekyll-gfm-admonitions
+
+author:
+  name: Takuto Ban
+  email: "takutoban22@gmail.com"
+
+minima:
+  skin: dark
+  social_links:
+  - title: Jekyll repository at GitHub
+    icon: github
+    url: "https://github.com/takb123"
+  - title: Jekyll at X (formerly Twitter)
+    icon: x-twitter
+    url: "https://x.com/takb123"
+  hide_site_feed_link: true
 
 # Exclude from processing.
 # The following items will not be processed, by default.
